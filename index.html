@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nama Anda – Portofolio</title>
+    <meta
+      name="description"
+      content="Portofolio Nama Anda: proyek, keahlian, pengalaman, dan cara menghubungi."
+    />
+    <meta name="theme-color" content="#1e4bd8" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+    <header class="site-header" id="header">
+      <div class="container header-inner">
+        <a class="brand" href="#beranda" aria-label="Nama Anda, kembali ke atas"
+          >Nama Anda</a
+        >
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Buka menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="nav" aria-label="Navigasi utama">
+          <a href="#tentang">Tentang</a>
+          <a href="#proyek">Proyek</a>
+          <a href="#pengalaman">Pengalaman</a>
+          <a href="#kontak" class="nav-cta">Hubungi saya</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="konten">
+      <!-- BERANDA -->
+      <section class="hero" id="beranda">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="hero-role">Pengembang Web &amp; Desainer UI</p>
+            <h1>Halo, saya Nama Anda.</h1>
+            <p class="hero-lead">
+              Saya membuat situs dan aplikasi yang rapi, cepat, dan mudah
+              dipakai. Ganti kalimat ini dengan satu atau dua kalimat tentang
+              apa yang Anda kerjakan.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-light" href="#proyek">Lihat proyek</a>
+              <a class="btn btn-outline" href="cv-anda.pdf" download
+                >Unduh CV</a
+              >
+            </div>
+          </div>
+
+          <figure class="hero-photo">
+            <img
+              src="assets/foto-profil.svg"
+              alt="Foto profil Nama Anda"
+              width="400"
+              height="480"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- TENTANG -->
+      <section class="section" id="tentang">
+        <div class="container about">
+          <div class="about-text">
+            <h2>Tentang saya</h2>
+            <p>
+              Ceritakan secara singkat siapa Anda: latar belakang, apa yang Anda
+              sukai dari pekerjaan Anda, dan jenis proyek yang ingin Anda
+              kerjakan.
+            </p>
+            <p>
+              Paragraf kedua bisa berisi hal yang membuat Anda berbeda, misalnya
+              cara kerja, bidang yang sedang dipelajari, atau kegiatan di luar
+              pekerjaan.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Lokasi</dt>
+                <dd>Yogyakarta, Indonesia</dd>
+              </div>
+              <div>
+                <dt>Status</dt>
+                <dd>Terbuka untuk proyek baru</dd>
+              </div>
+              <div>
+                <dt>Bahasa</dt>
+                <dd>Indonesia, Inggris</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="skills">
+            <h3>Keahlian</h3>
+            <div class="skill-group">
+              <h4>Pengembangan</h4>
+              <ul>
+                <li>HTML &amp; CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h4>Desain</h4>
+              <ul>
+                <li>Figma</li>
+                <li>Desain antarmuka</li>
+                <li>Prototipe</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h4>Alat</h4>
+              <ul>
+                <li>Git &amp; GitHub</li>
+                <li>VS Code</li>
+                <li>Penerapan di hosting</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROYEK -->
+      <section class="section section-tint" id="proyek">
+        <div class="container">
+          <h2>Proyek pilihan</h2>
+          <p class="section-intro">
+            Tiga pekerjaan yang paling mewakili kemampuan saya.
+          </p>
+
+          <ol class="projects">
+            <li class="project">
+              <img
+                src="assets/proyek-1.svg"
+                alt="Tampilan proyek Toko Online"
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3>Toko Online UMKM</h3>
+                <p>
+                  Situs jual beli untuk usaha kecil dengan katalog produk,
+                  keranjang, dan pembayaran. Jelaskan peran dan hasilnya di
+                  sini.
+                </p>
+                <ul class="tags" aria-label="Teknologi yang dipakai">
+                  <li>React</li>
+                  <li>Node.js</li>
+                  <li>MySQL</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener">Buka situs</a>
+                  <a href="#" target="_blank" rel="noopener">Kode sumber</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project">
+              <img
+                src="assets/proyek-2.svg"
+                alt="Tampilan proyek Dasbor Keuangan"
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3>Dasbor Keuangan Pribadi</h3>
+                <p>
+                  Aplikasi untuk mencatat pemasukan dan pengeluaran dengan
+                  grafik bulanan. Tulis masalah yang diselesaikan.
+                </p>
+                <ul class="tags" aria-label="Teknologi yang dipakai">
+                  <li>JavaScript</li>
+                  <li>Chart.js</li>
+                  <li>CSS</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener">Buka situs</a>
+                  <a href="#" target="_blank" rel="noopener">Kode sumber</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="project">
+              <img
+                src="assets/proyek-3.svg"
+                alt="Tampilan proyek Aplikasi Reservasi"
+                width="480"
+                height="300"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3>Aplikasi Reservasi Kafe</h3>
+                <p>
+                  Desain dan prototipe aplikasi pemesanan meja, dari riset
+                  pengguna sampai tampilan akhir.
+                </p>
+                <ul class="tags" aria-label="Alat yang dipakai">
+                  <li>Figma</li>
+                  <li>Riset pengguna</li>
+                  <li>Prototipe</li>
+                </ul>
+                <div class="project-links">
+                  <a href="#" target="_blank" rel="noopener">Lihat desain</a>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- PENGALAMAN -->
+      <section class="section" id="pengalaman">
+        <div class="container">
+          <h2>Pengalaman &amp; pendidikan</h2>
+
+          <ol class="timeline">
+            <li>
+              <time>2024 – sekarang</time>
+              <h3>Web Developer, Nama Perusahaan</h3>
+              <p>
+                Membangun dan merawat situs klien. Tulis satu pencapaian yang
+                bisa diukur.
+              </p>
+            </li>
+            <li>
+              <time>2022 – 2024</time>
+              <h3>Pekerja Lepas (Freelance)</h3>
+              <p>
+                Mengerjakan situs profil usaha dan toko online untuk klien
+                lokal.
+              </p>
+            </li>
+            <li>
+              <time>2018 – 2022</time>
+              <h3>S1 Teknik Informatika, Nama Universitas</h3>
+              <p>
+                Fokus pada pengembangan web dan interaksi manusia dan komputer.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- KONTAK -->
+      <section class="section contact" id="kontak">
+        <div class="container contact-inner">
+          <div class="contact-text">
+            <h2>Mari bekerja sama</h2>
+            <p>
+              Punya proyek atau pertanyaan? Kirim pesan, saya biasanya membalas
+              dalam satu atau dua hari.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <a href="mailto:azradwiananda2@gmail.com">email@contoh.com</a>
+              </li>
+              <li>
+                <a href="https://github.com/kenz" target="_blank" rel="noopener"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener"
+                  >Instagram</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="form"
+            id="contactForm"
+            data-email="email@contoh.com"
+            novalidate
+          >
+            <div class="field">
+              <label for="nama">Nama</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                autocomplete="name"
+                required
+              />
+              <p class="error" id="namaError" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+              <p class="error" id="emailError" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="pesan">Pesan</label>
+              <textarea id="pesan" name="pesan" rows="5" required></textarea>
+              <p class="error" id="pesanError" role="alert"></p>
+            </div>
+            <button type="submit" class="btn btn-light">Kirim pesan</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="tahun">2026</span> Nama Anda. Semua hak dilindungi.
+        </p>
+        <a href="#beranda">Kembali ke atas</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
